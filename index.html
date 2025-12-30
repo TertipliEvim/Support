@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Tertipli Evim</title>
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 40px auto;
+            padding: 24px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 16px;
+        }
+
+        .lang-switch button {
+            background: none;
+            border: 1px solid #ddd;
+            padding: 6px 12px;
+            margin-left: 6px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .lang-switch button.active {
+            background-color: #333;
+            color: #fff;
+            border-color: #333;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 6px;
+        }
+
+        h2 {
+            font-size: 20px;
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+
+        p, li {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #777;
+            text-align: center;
+        }
+
+        .lang {
+            display: none;
+        }
+
+        .lang.active {
+            display: block;
+        }
+
+        .contact-box {
+            margin-top: 24px;
+            padding: 16px;
+            background-color: #f3f3f3;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Language Switch -->
+    <div class="lang-switch">
+        <button id="btn-tr" class="active" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
+    </div>
+
+    <!-- TURKISH -->
+    <div id="tr" class="lang active">
+        <h1>Destek</h1>
+
+        <p>
+            <strong>Tertipli Evim</strong> uygulamasıyla ilgili her türlü soru, öneri
+            veya geri bildiriminiz için bizimle iletişime geçebilirsiniz.
+        </p>
+
+        <h2>Size Nasıl Yardımcı Olabiliriz?</h2>
+        <ul>
+            <li>Uygulama kullanımı ile ilgili sorular</li>
+            <li>Hata bildirimleri</li>
+            <li>Öneri ve geri bildirimler</li>
+            <li>Hatırlatıcı ve temizlik planı sorunları</li>
+        </ul>
+
+        <h2>Veri ve Gizlilik</h2>
+        <p>
+            Tertipli Evim, tüm verileri yalnızca cihazınızda saklar.
+            Hesap oluşturma veya kişisel veri paylaşımı gerekmez.
+        </p>
+
+        <div class="contact-box">
+            <h2>İletişim</h2>
+            <p>
+                📧 E-posta: <a href="mailto:info.tertiplievim@gmail.com">info.tertiplievim@gmail.com</a><br>
+                ⏱️ Geri dönüş süresi: En kısa sürede
+            </p>
+        </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <div id="en" class="lang">
+        <h1>Support</h1>
+
+        <p>
+            If you have any questions, feedback, or issues regarding
+            <strong>Tertipli Evim</strong>, feel free to contact us.
+        </p>
+
+        <h2>How Can We Help?</h2>
+        <ul>
+            <li>Questions about using the app</li>
+            <li>Bug reports</li>
+            <li>Suggestions and feedback</li>
+            <li>Issues with reminders or cleaning plans</li>
+        </ul>
+
+        <h2>Data & Privacy</h2>
+        <p>
+            Tertipli Evim stores all data locally on your device.
+            No account or personal data is required.
+        </p>
+
+        <div class="contact-box">
+            <h2>Contact</h2>
+            <p>
+                📧 Email: <a href="mailto:info.tertiplievim@gmail.com">info.tertiplievim@gmail.com</a><br>
+                ⏱️ Response time: As soon as possible
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Tertipli Evim
+    </footer>
+
+</div>
+
+<script>
+    function setLang(lang) {
+        document.getElementById("tr").classList.remove("active");
+        document.getElementById("en").classList.remove("active");
+        document.getElementById("btn-tr").classList.remove("active");
+        document.getElementById("btn-en").classList.remove("active");
+
+        document.getElementById(lang).classList.add("active");
+        document.getElementById("btn-" + lang).classList.add("active");
+    }
+</script>
+
+</body>
+</html>
